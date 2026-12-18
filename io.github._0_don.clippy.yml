@@ -56,7 +56,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/0-don/clippy.git
-        commit: 9cbad96071ddca52bb24f5f6ed54614c034e753a
+        commit: 26b65a6f10891b7ab5016ef854cba97bd626e98c
       - node-sources.json
       - cargo-sources.json
       - type: file
